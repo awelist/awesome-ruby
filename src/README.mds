@@ -1,41 +1,82 @@
-doc "Awesome Name" {
+doc "Awesome Ruby" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/655452405.svg)](https://doi.org/10.5281/zenodo.19681704) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Learning Ruby" {
+    | - [Ruby Documentation](https://ruby-doc.org/) - The official Ruby documentation with guides, tutorials, and references.
+    | - [Ruby Monk](https://rubymonk.com/) - Interactive Ruby tutorials for beginners and advanced developers.
+    | - [Learn Ruby the Hard Way](https://learnrubythehardway.org/) - A free online book that takes you from beginner to advanced Ruby programming.
+    | - [RubyTapas](https://www.rubytapas.com/) - A collection of short screencasts with tips and tricks for Ruby developers.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Ruby Style Guides" {
+    | - [Ruby Style Guide](https://github.com/rubocop-hq/ruby-style-guide) - A community-driven Ruby coding style guide.
+    | - [RuboCop](https://github.com/rubocop-hq/rubocop) - A widely-used Ruby static code analyzer and formatter.
+    | - [Reek](https://github.com/troessner/reek) - A tool for detecting code smells in Ruby.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Libraries and Frameworks" {
+    | - [Ruby on Rails](https://rubyonrails.org/) - A powerful and popular web application framework built in Ruby.
+    | - [Sinatra](http://sinatrarb.com/) - A lightweight web framework for building small web applications.
+    | - [Hanami](https://hanamirb.org/) - A modern Ruby web framework with a focus on simplicity and performance.
+    | - [RSpec](https://rspec.info/) - A testing framework for behavior-driven development in Ruby.
+    | - [Sidekiq](https://sidekiq.org/) - A background processing framework for Ruby that uses threads instead of forks.
+    | - [ActiveRecord](https://guides.rubyonrails.org/active_record_basics.html) - The database ORM (Object-Relational Mapping) library used in Ruby on Rails.
+    | - [Sequel](https://sequel.jeremyevans.net/) - A simple and flexible database toolkit for Ruby.
+  }
+
+  section "Tools and Utilities" {
+    | - [Bundler](https://bundler.io/) - A dependency manager for Ruby projects.
+    | - [RVM](https://rvm.io/) - A Ruby version manager that allows you to manage multiple Ruby installations.
+    | - [Pry](https://pry.github.io/) - A powerful alternative to the standard IRB (Interactive Ruby) console.
+    | - [dotenv](https://github.com/bkeepers/dotenv) - A gem that loads environment variables from a `.env` file.
+    | - [RuboCop](https://github.com/rubocop-hq/rubocop) - A static code analyzer and formatter for Ruby.
+  }
+
+  section "Testing" {
+    | - [RSpec](https://rspec.info/) - A testing framework for behavior-driven development in Ruby.
+    | - [Capybara](https://teamcapybara.github.io/capybara/) - An acceptance test framework for web applications.
+    | - [FactoryBot](https://github.com/thoughtbot/factory_bot) - A library for setting up Ruby objects as test data.
+    | - [SimpleCov](https://github.com/simplecov-ruby/simplecov) - A code coverage analysis tool for Ruby.
+  }
+
+  section "Performance Optimization" {
+    | - [Bullet](https://github.com/flyerhzm/bullet) - A gem that helps to detect N+1 queries and other performance issues in Ruby on Rails applications.
+    | - [Rack Mini Profiler](https://github.com/MiniProfiler/rack-mini-profiler) - A middleware that displays speed badges and profiling information for Ruby applications.
+    | - [Dalli](https://github.com/petergoldstein/dalli) - A high-performance memcached client for Ruby.
+  }
+
+  section "Deployment" {
+    | - [Capistrano](https://github.com/capistrano/capistrano) - A remote server automation and deployment tool written in Ruby.
+    | - [Heroku](https://www.heroku.com/) - A cloud platform that supports Ruby applications and provides easy deployment.
+  }
+
+  section "Community" {
+    | - [RubyGems](https://rubygems.org/) - The official repository for Ruby gems.
+    | - [Ruby Forum](https://www.ruby-forum.com/) - An online community for Ruby discussions and support.
+    | - [Stack Overflow](https://stackoverflow.com/questions/tagged/ruby) - A Q&A platform where you can find answers to Ruby-related questions.
+  }
+
+  section "Blogs" {
+    | - [Ruby Inside](https://www.rubyinside.com/) - A popular blog with news, tutorials, and articles about Ruby.
+    | - [RubyFlow](https://www.rubyflow.com/) - A Ruby community-driven link blog.
+    | - [Thoughtbot Blog](https://thoughtbot.com/blog) - A blog featuring Ruby and Rails tutorials, best practices, and case studies.
   }
 
   section "Contribute" {
@@ -46,16 +87,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
