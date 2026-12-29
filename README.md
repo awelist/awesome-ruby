@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/655452405.svg)](https://doi.org/10.5281/zenodo.19681704)
 
+📌 This repository is archived with Zenodo and can be cited using the DOI above.
+
+> A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
+
 ## Table of Contents
 
 - [Learning Ruby](#learning-ruby)
@@ -17,12 +23,6 @@
 - [Blogs](#blogs)
 - [Contribute](#contribute)
 - [License](#license)
-
-📌 This repository is archived with Zenodo and can be cited using the DOI above.
-
-> A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Learning Ruby
 
